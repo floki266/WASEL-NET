@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISP Unified</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="nav-left">
+    <button class="btn primary" id="navHome">الرئيسية</button>
+    <button class="btn gray" id="navAccount">الحساب</button>
+  </div>
+  <div>
+    <img src="logo.png" alt="ISP Unified" width="130">
+  </div>
+</header>
+
+<div class="container">
+
+  <section id="homeSection">
+
+  <div class="home-providers">
+    <div class="home-title">
+      <div class="wifi-icon">📶</div>
+      <h2>اختر مزود خدمة الإنترنت</h2>
+      <p>اختر الشركة المناسبة لك للبدء في الخدمة</p>
+    </div>
+
+    <div class="providers-grid">
+
+      <div class="provider-card">
+        <div class="provider-info">
+          <img src="افريقية.jpg">
+          <div>
+            <h4>أفريقيا للاتصالات والتقنية</h4>
+            <p>خدمات اتصالات متطورة</p>
+          </div>
+        </div>
+        <button class="btn primary"
+          onclick="selectProvider('أفريقيا للاتصالات والتقنية','افريقية.jpg')">
+          اختيار
+        </button>
+      </div>
+
+      <div class="provider-card">
+        <div class="provider-info">
+          <img src="اوزون.jpg">
+          <div>
+            <h4>OZON للاتصالات</h4>
+            <p>شبكة موثوقة ومستقرة</p>
+          </div>
+        </div>
+        <button class="btn primary"
+          onclick="selectProvider('OZON للاتصالات','اوزون.jpg')">
+          اختيار
+        </button>
+      </div>
+
+      <div class="provider-card">
+        <div class="provider-info">
+          <img src="LTT.jpg">
+          <div>
+            <h4>LTT للاتصالات والتقنية</h4>
+            <p>بنية تحتية قوية</p>
+          </div>
+        </div>
+        <button class="btn primary"
+          onclick="selectProvider('LTT للاتصالات والتقنية','LTT.jpg')">
+          اختيار
+        </button>
+      </div>
+
+      <div class="provider-card">
+        <div class="provider-info">
+          <img src="زاجل.jpg">
+          <div>
+            <h4>زاجل للاتصالات</h4>
+            <p>شبكة موثوقة ومستقرة</p>
+          </div>
+        </div>
+        <button class="btn primary"
+          onclick="selectProvider('زاجل للاتصالات','زاجل.jpg')">
+          اختيار
+        </button>
+      </div>
+
+    </div>
+
+    <p class="note">
+      يمكنك تغيير مزود الخدمة في أي وقت من الإعدادات
+    </p>
+  </div>
+</section>
+
+  <section id="accountSection" style="display:none">
+    <div class="card">
+      <div class="card-header">
+        <h3>معلومات الحساب</h3>
+        <span>👤</span>
+      </div>
+
+      <div class="field">
+        <label>الاسم</label>
+        <input type="text" id="accountName" placeholder="أدخل اسمك">
+      </div>
+
+      <div class="field">
+        <label>رقم الهاتف</label>
+        <input type="text" id="accountPhone" placeholder="أدخل رقم الهاتف">
+      </div>
+
+      <div class="field">
+        <label>البريد الإلكتروني</label>
+        <input type="email" id="accountEmail" placeholder="أدخل بريدك الإلكتروني">
+      </div>
+
+      <button class="btn gray" id="editAccountBtn">تعديل المعلومات</button>
+      <button class="btn primary" id="saveAccountBtn" style="display:none">حفظ التغييرات</button>
+    </div>
+    <div class="card">
+  <div class="card-header">
+    <h3>الحسابات المصرفية</h3>
+    <span>🏦</span>
+  </div>
+
+  <div class="field">
+    <label>اسم البنك</label>
+    <input type="text" id="bankName" placeholder="أدخل اسم البنك">
+  </div>
+
+  <div class="field">
+    <label>رقم الحساب</label>
+    <input type="text" id="bankAccountNumber" placeholder="أدخل رقم الحساب">
+  </div>
+
+  <button class="btn primary" id="addBankBtn">إضافة حساب مصرفي</button>
+
+  <div id="bankList" style="margin-top:15px;">
+    <!-- سيتم عرض الحسابات هنا -->
+  </div>
+</div>
+
+  </section>
+
+</div>
+
+<script src="home.js"></script>
+</body>
+</html>

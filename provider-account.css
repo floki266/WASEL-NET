@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+  font-family: Cairo, sans-serif;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden; /* يمنع تصغير الشاشة */
+  background: #f6f8fb;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background: #fff;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  border: none;
+  background: #eee;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.nav-btn.active {
+  background: #6c3cff;
+  color: white;
+}
+
+/* ===== Container ===== */
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+/* ===== Provider Banner ===== */
+/* ===== Provider Banner ===== */
+.provider-banner {
+  background: linear-gradient(135deg, #6c3cff, #8b5cff);
+  color: white;
+  padding: 20px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.provider-icon {
+  width: 70px;       /* حجم العنصر */
+  height: 70px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  overflow: hidden;  /* لمنع خروج الصورة */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  padding: 5px;       /* يمكن تغييره حسب الحاجة */
+}
+
+.provider-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* يحافظ على تناسب الصورة */
+}
+
+/* ===== Info Section ===== */
+.info-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.info-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.percent {
+  color: #6c3cff;
+  font-size: 22px;
+}
+
+.progress {
+  background: #eee;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.bar {
+  width: 65%;
+  height: 8px;
+  background: orange;
+}
+
+/* ===== Tabs ===== */
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  background: #eee;
+  flex: 1;
+  min-width: 110px;
+}
+
+.tab.active {
+  background: #6c3cff;
+  color: white;
+}
+
+/* ===== Packages ===== */
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.package-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 18px;
+  text-align: center;
+  border: 2px solid transparent;
+}
+
+.package-card.featured {
+  border-color: #6c3cff;
+  background: #faf7ff;
+}
+
+.package-card h3 {
+  color: #6c3cff;
+}
+
+.package-card button {
+  margin-top: 15px;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 20px;
+  background: #6c3cff;
+  color: white;
+  cursor: pointer;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+
+  .provider-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tabs {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .provider-banner h2 {
+    font-size: 18px;
+  }
+
+  .info-card {
+    padding: 15px;
+  }
+
+  .package-card h3 {
+    font-size: 17px;
+  }
+}

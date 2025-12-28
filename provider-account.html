@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>حساب المزود</title>
+  <link rel="stylesheet" href="provider-account.css">
+  <link rel="stylesheet" href="home.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="nav-left">
+    <button class="btn primary" id="navHome">الرئيسية</button>
+    <button class="btn gray" id="navAccount">الحساب</button>
+  </div>
+  <div>
+    <span id="providerBrand"></span> 📶
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- ===== Banner ===== -->
+  <div class="provider-banner">
+    <div>
+      <h2 id="providerName"></h2>
+      <p>إدارة اشتراكك والباقات المتاحة</p>
+    </div>
+    
+  </div>
+
+  <!-- ===== Info Cards ===== -->
+  <div class="info-grid">
+    <div class="info-card">
+      <h4>معدل الاستهلاك</h4>
+      <span class="percent">65%</span>
+      <div class="progress">
+        <div class="bar"></div>
+      </div>
+      <small>65 جيجا من 100 جيجا</small>
+    </div>
+
+    <div class="info-card">
+      <h4>معلومات الحساب</h4>
+      <p>اسم الحساب: <strong id="userName"></strong></p>
+      <p>الباقة الحالية: 50 ميجا</p>
+    </div>
+  </div>
+
+  <!-- ===== Packages ===== -->
+  <div class="packages">
+    <div class="tabs">
+      <button class="tab active" onclick="showPackages('normal', this)">باقات عادية</button>
+      <button class="tab" onclick="showPackages('monthly', this)">باقات شهرية</button>
+      <button class="tab" onclick="showPackages('yearly', this)">باقات سنوية</button>
+    </div>
+
+    <div class="packages-grid" id="packagesGrid">
+      <!-- JS -->
+    </div>
+  </div>
+
+  <!-- ===== دعم فني ===== -->
+  <div style="margin-top:20px; text-align:center;">
+    <button class="btn primary" onclick="supportTicket()">الدعم الفني</button>
+  </div>
+
+</div>
+
+<script src="provider-account.js"></script>
+</body>
+</html>

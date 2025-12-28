@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسجيل الدخول للمزود</title>
+  <link rel="stylesheet" href="provider.css">
+</head>
+<body>
+
+<header class="navbar">
+  <span class="link" onclick="history.back()">← العودة</span>
+  <strong>wasel net</strong>
+</header>
+
+<div class="card login-card">
+  <div class="provider-header">
+    <img id="providerLogo" src="" alt="">
+    <h3 id="providerName"></h3>
+    <p>تسجيل الدخول إلى حسابك</p>
+  </div>
+
+<input type="text" id="contractNumber" placeholder="رقم العقد">
+  <input type="password" placeholder="كلمة المرور">
+
+  <a href="#" class="forgot" style="text-align: center; line-height: 48px">نسيت كلمة المرور؟</a>
+
+<button class="btn primary" onclick="loginProvider()">تسجيل الدخول</button>
+
+  <hr>
+
+  <p>ليس لديك حساب لدى الشركة؟</p>
+  <button class="btn outline" onclick="goRegister()">الاشتراك في المزود</button>
+</div>
+
+<script src="provider.js"></script>
+</body>
+</html>
